@@ -1,0 +1,18 @@
+# NetBeans / Ant
+/build/
+/dist/
+/nbproject/private/
+/nbproject/build-impl.xml
+
+# Java
+*.class
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files produced at runtime
+*.dat
+*.bin
+infopartida.txt
